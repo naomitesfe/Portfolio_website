@@ -4,7 +4,7 @@ Welcome to my personal portfolio website! This project showcases who I am, what 
 
 ## 🔗 Live Demo
 
-Access the live site here: [https://your-username.github.io/my-portfolio](https://your-username.github.io/my-portfolio)
+Access the live site here: [https://naomitesfe.github.io/Portfolio_website/](https://naomitesfe.github.io/Portfolio_website/)
 
 ## ✨ Features
 
@@ -39,9 +39,9 @@ Pesronal-Website/
 ## 🚀 How to Run Locally
 
 ```bash
-git clone https://github.com/naomitesfe/Personal-Website.git
-cd Personal-Website
+git clone https://github.com/naomitesfe/Portfolio_website.git
+cd Portfolio_website
 Open index.html in your browser
 ```
-##📬 Contact
+## 📬Contact
 If you’d like to connect, feel free to use the contact form on the site or email me directly.
